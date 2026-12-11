@@ -54,3 +54,6 @@ Under **Settings → Notifications**, add a channel (desktop notifications work 
 - Turn on automatic deep analysis for high-Value items in a topic's automation settings.
 - Keep an eye on the usage meter, and set a monthly budget warning (Settings → Usage).
 - Run scans from a script or cron job with the [command-line interface](CLI).
+
+<p align="center"><img src="https://raw.githubusercontent.com/A-TWJ/scout/main/docs/images/inbox-light.png" alt="Scout inbox in light theme" width="820"></p>
+

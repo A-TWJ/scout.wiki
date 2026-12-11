@@ -1,3 +1,7 @@
+<p align="center"><img src="https://raw.githubusercontent.com/A-TWJ/scout/main/docs/images/new-topic.png" alt="Creating a topic from one sentence" width="820"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/A-TWJ/scout/main/docs/images/topic-editor.png" alt="Topic editor" width="820"></p>
+
 A **topic** is one thing you want to follow: a research field, a technology, a market, a company, an open-source project. Each topic has its own sources, scoring rules, automation and notification rules, and its own section in the inbox.
 
 ## Creating a topic

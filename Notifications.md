@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/A-TWJ/scout/main/docs/images/notifications.png" alt="Notification channels" width="820"></p>
+
 Scout can tell you about the items that matter as soon as they are scored, once per scan, or in a daily or weekly digest, on any of these channels:
 
 | Kind id | Channel | What you need |
